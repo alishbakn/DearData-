@@ -1,3 +1,9 @@
+//creating a page option for more data entries
+int currentPage = 1;
+int totalPages = 4;
+
+
+
 void setup()
 {
   size(600, 600);
@@ -33,7 +39,7 @@ void setup()
   transport3 = new categoryLine(275, 325, 257, #F78132, false);
   technology3 = new categoryLine(325, 405, 257, #394BBC, true);
   animals3 = new categoryLine(405, 490, 257, #62BEFA, true);
-  
+
   // Initialising objects of categoryLine - Day 4
 
   nature4 = new categoryLine(42, 92, 357, #97BF7D, false);
@@ -43,7 +49,7 @@ void setup()
   transport4 = new categoryLine(255, 285, 357, #F78132, true);
   technology4 = new categoryLine(285, 345, 357, #394BBC, true);
   animals4 = new categoryLine(345, 490, 357, #62BEFA, false);
-  
+
   // Initialising objects of categoryLine - Day 5
 
   nature5 = new categoryLine(42, 92, 457, #97BF7D, false);
@@ -58,31 +64,31 @@ void setup()
   //initialising objects of soundShape
   //day 1
   // Nature
-  sounds.add(new soundShape(55, 65));
-  sounds.add(new soundShape(80, 75));
-  sounds.add(new soundShape(105, 65));
+  soundsPage1.add(new soundShape(55, 65));
+  soundsPage1.add(new soundShape(80, 75));
+  soundsPage1.add(new soundShape(105, 65));
 
   // Human activity
-  sounds.add(new soundShape(135, 75));
-  sounds.add(new soundShape(160, 85));
-  sounds.add(new soundShape(185, 75));
-  sounds.add(new soundShape(210, 57));
+  soundsPage1.add(new soundShape(135, 75));
+  soundsPage1.add(new soundShape(160, 85));
+  soundsPage1.add(new soundShape(185, 75));
+  soundsPage1.add(new soundShape(210, 57));
 
   // Objects
-  sounds.add(new soundShape(235, 57));
-  sounds.add(new soundShape(260, 65));
-  sounds.add(new soundShape(285, 85));
+  soundsPage1.add(new soundShape(235, 57));
+  soundsPage1.add(new soundShape(260, 65));
+  soundsPage1.add(new soundShape(285, 85));
 
   // Household
-  sounds.add(new soundShape(315, 93));
-  sounds.add(new soundShape(340, 75));
+  soundsPage1.add(new soundShape(315, 93));
+  soundsPage1.add(new soundShape(340, 75));
 
   // Transport
-  sounds.add(new soundShape(375, 93));
+  soundsPage1.add(new soundShape(375, 93));
 
   // Technology
-  sounds.add(new soundShape(405, 65));
-  sounds.add(new soundShape(430, 57));
+  soundsPage1.add(new soundShape(405, 65));
+  soundsPage1.add(new soundShape(430, 57));
 
   // Animals - no recorded sounds
 
@@ -91,93 +97,90 @@ void setup()
   //nature - no recorded sounds
 
   //Human activity
-  sounds.add(new soundShape(105, 175));
-  sounds.add(new soundShape(130, 165));
-  sounds.add(new soundShape(155, 175));
+  soundsPage1.add(new soundShape(105, 175));
+  soundsPage1.add(new soundShape(130, 165));
+  soundsPage1.add(new soundShape(155, 175));
 
   //Objects
-  sounds.add(new soundShape(185, 165));
+  soundsPage1.add(new soundShape(185, 165));
 
   //Household
-  sounds.add(new soundShape(215, 193));
+  soundsPage1.add(new soundShape(215, 193));
 
   //Transport
-  sounds.add(new soundShape(245, 193));
+  soundsPage1.add(new soundShape(245, 193));
 
   //Technology
-  sounds.add(new soundShape(275, 185));
-  sounds.add(new soundShape(300, 175));
-  sounds.add(new soundShape(325, 193));
+  soundsPage1.add(new soundShape(275, 185));
+  soundsPage1.add(new soundShape(300, 175));
+  soundsPage1.add(new soundShape(325, 193));
 
   //Animals
-  sounds.add(new soundShape(360, 175));
-  
-  
+  soundsPage1.add(new soundShape(360, 175));
+
+
   //day 3
   //Object
-  sounds.add(new soundShape(157, 265));
-  
+  soundsPage1.add(new soundShape(157, 265));
+
   //Household
-  sounds.add(new soundShape(207, 293));
-  sounds.add(new soundShape(232, 285));
-  sounds.add(new soundShape(257, 275));
-  
+  soundsPage1.add(new soundShape(207, 293));
+  soundsPage1.add(new soundShape(232, 285));
+  soundsPage1.add(new soundShape(257, 275));
+
   //Transport - no recorded sounds
-  
+
   //Technology
-  sounds.add(new soundShape(340, 285));
-  sounds.add(new soundShape(365, 275));
-  sounds.add(new soundShape(390, 293));
-  
+  soundsPage1.add(new soundShape(340, 285));
+  soundsPage1.add(new soundShape(365, 275));
+  soundsPage1.add(new soundShape(390, 293));
+
   //Animal
-  sounds.add(new soundShape(420, 275));
-  
+  soundsPage1.add(new soundShape(420, 275));
+
   //day 4
   //nature - no recorded sounds
-  
-  //human activity 
-  sounds.add(new soundShape(107, 365));
-  sounds.add(new soundShape(132, 365));
-  sounds.add(new soundShape(157, 375));
-  
+
+  //human activity
+  soundsPage1.add(new soundShape(107, 365));
+  soundsPage1.add(new soundShape(132, 365));
+  soundsPage1.add(new soundShape(157, 375));
+
   //objects
-  sounds.add(new soundShape(190, 357));
-  
+  soundsPage1.add(new soundShape(190, 357));
+
   //household
-  sounds.add(new soundShape(220, 393));
-  sounds.add(new soundShape(235, 375));
-  
+  soundsPage1.add(new soundShape(220, 393));
+  soundsPage1.add(new soundShape(235, 375));
+
   //transport
-  sounds.add(new soundShape(270, 375));
-  
+  soundsPage1.add(new soundShape(270, 375));
+
   //technology
-  sounds.add(new soundShape(300, 393));
-  sounds.add(new soundShape(325, 365));
-  
-  //day 5 
+  soundsPage1.add(new soundShape(300, 393));
+  soundsPage1.add(new soundShape(325, 365));
+
+  //day 5
   //nature - no recorded data
-  
+
   //human acitvity
-  sounds.add(new soundShape(107, 465));
-  
+  soundsPage1.add(new soundShape(107, 465));
+
   //objects
-  sounds.add(new soundShape(140, 475));
-  
+  soundsPage1.add(new soundShape(140, 475));
+
   //household
-  sounds.add(new soundShape(175, 485));
-  
+  soundsPage1.add(new soundShape(175, 485));
+
   //transport
-  sounds.add(new soundShape(210, 493));
-  
+  soundsPage1.add(new soundShape(210, 493));
+
   //technology
-  sounds.add(new soundShape(245, 457));
-  sounds.add(new soundShape(270, 485));
+  soundsPage1.add(new soundShape(245, 457));
+  soundsPage1.add(new soundShape(270, 485));
 
   //animals
-  sounds.add(new soundShape(305, 475));
-  
-  
-  
+  soundsPage1.add(new soundShape(305, 475));
 }
 
 //declaring my objects for categoryLine
@@ -224,12 +227,23 @@ categoryLine animals5;
 
 //using arrayList to store all my soundShape objects
 //an empty arrayList
-ArrayList<soundShape> sounds = new ArrayList<soundShape>();
+ArrayList<soundShape> soundsPage1 = new ArrayList<soundShape>();
 
 
 void draw ()
 {
 
+
+  if (currentPage == 1) {
+    page1();
+  } else if (currentPage == 2) {
+    page2();
+  }
+  displayButtons();
+}
+
+void page1()
+{
   //draws the lines for each category
   //day 1
   nature1.display();
@@ -248,7 +262,7 @@ void draw ()
   transport2.display();
   technology2.display();
   animals2.display();
-  
+
   //day 3
   nature3.display();
   humanActivity3.display();
@@ -257,8 +271,8 @@ void draw ()
   transport3.display();
   technology3.display();
   animals3.display();
-  
-  //day 4 
+
+  //day 4
   nature4.display();
   humanActivity4.display();
   objects4.display();
@@ -267,7 +281,7 @@ void draw ()
   technology4.display();
   animals4.display();
 
-  //day 5 
+  //day 5
   nature5.display();
   humanActivity5.display();
   objects5.display();
@@ -278,8 +292,61 @@ void draw ()
 
   //draws the circle for the sounds
   //loops retrieves the sound at given index and loops until each is accessed
-  for (int i = 0; i < sounds.size(); i++)
+  for (int i = 0; i < soundsPage1.size(); i++)
   {
-    sounds.get(i).display();
+    soundsPage1.get(i).display();
+  }
+}
+
+void page2() {
+
+  //Day 6-10 categoryLine display calls will go here
+    //for (int i = 0; i < soundsPage2.size(); i++) {
+    //soundsPage2.get(i).display();
+  //}
+}
+
+
+void displayButtons()
+{
+  // Previous button
+  fill(255);
+  stroke(0);
+  strokeWeight(1);
+  rect(40, 540, 100, 30);
+
+  // Next button
+  rect(460, 540, 100, 30);
+
+  // Button text
+  fill(0);
+  textSize(12);
+  textAlign(CENTER, CENTER);
+
+  text("Previous", 90, 555);
+  text("Next", 510, 555);
+
+  // Page number
+  text("Page " + currentPage, 300, 555);
+}
+
+void mousePressed()
+{
+  //Previous button
+  if (mouseX >= 40 && mouseX <= 140 &&
+    mouseY >= 540 && mouseY <= 570) {
+
+    if (currentPage > 1) {
+      currentPage--;
+    }
+  }
+
+  // Next button
+  if (mouseX >= 460 && mouseX <= 560 &&
+    mouseY >= 540 && mouseY <= 570) {
+
+    if (currentPage < totalPages) {
+      currentPage++;
+    }
   }
 }
