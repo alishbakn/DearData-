@@ -65,7 +65,7 @@ void setup()
   transport6 = new categoryLine(280, 330, 57, #F78132, false);
   technology6 = new categoryLine(330, 380, 57, #394BBC, false);
   animals6 = new categoryLine(380, 490, 57, #62BEFA, true);
-  
+
   //day 7 (page 2)
   nature7 = new categoryLine(42, 92, 157, #97BF7D, false);
   humanActivity7 = new categoryLine(92, 220, 157, #F04682, true);
@@ -74,7 +74,7 @@ void setup()
   transport7 = new categoryLine(350, 405, 157, #F78132, true);
   technology7 = new categoryLine(405, 460, 157, #394BBC, true);
   animals7 = new categoryLine(460, 490, 157, #62BEFA, false);
-  
+
   //day 8 (page 2)
   nature8 = new categoryLine(42, 92, 257, #97BF7D, false);
   humanActivity8 = new categoryLine(92, 142, 257, #F04682, false);
@@ -83,7 +83,7 @@ void setup()
   transport8 = new categoryLine(270, 320, 257, #F78132, false);
   technology8 = new categoryLine(320, 350, 257, #394BBC, true);
   animals8 = new categoryLine(350, 490, 257, #62BEFA, false);
-  
+
   //day 9 (page 2)
   nature9 = new categoryLine(42, 92, 357, #97BF7D, false);
   humanActivity9 = new categoryLine(92, 225, 357, #F04682, true);
@@ -92,7 +92,7 @@ void setup()
   transport9 = new categoryLine(290, 320, 357, #F78132, true);
   technology9 = new categoryLine(320, 350, 357, #394BBC, true);
   animals9 = new categoryLine(350, 490, 357, #62BEFA, false);
-  
+
   //day 10 (page 2)
   nature10 = new categoryLine(42, 92, 457, #97BF7D, false);
   humanActivity10 = new categoryLine(92, 142, 457, #F04682, false);
@@ -101,8 +101,8 @@ void setup()
   transport10 = new categoryLine(245, 295, 457, #F78132, true);
   technology10 = new categoryLine(295, 350, 457, #394BBC, true);
   animals10 = new categoryLine(350, 490, 457, #62BEFA, true);
-  
-  
+
+
   //day 11 (page 3)
   nature11 = new categoryLine(42, 70, 57, #97BF7D, true);
   humanActivity11 = new categoryLine(70, 120, 57, #F04682, false);
@@ -119,7 +119,7 @@ void setup()
   household12 = new categoryLine(172, 222, 157, #C24EE3, false);
   transport12 = new categoryLine(222, 310, 157, #F78132, true);
   technology12 = new categoryLine(310, 360, 157, #394BBC, false);
-  animals12 = new categoryLine(360, 490, 157, #62BEFA,false);
+  animals12 = new categoryLine(360, 490, 157, #62BEFA, false);
 
 
   //initialising objects of soundShape
@@ -242,160 +242,159 @@ void setup()
 
   //animals
   soundsPage1.add(new soundShape(305, 475));
-  
-  
-  //page 2 - nature 
+
+
+  //page 2 - nature
   soundsPage2.add(new soundShape(55, 75));
   soundsPage2.add(new soundShape(80, 75));
   soundsPage2.add(new soundShape(105, 75));
-  
+
   //human activity
   soundsPage2.add(new soundShape(135, 57));
   soundsPage2.add(new soundShape(160, 93));
   soundsPage2.add(new soundShape(185, 85));
-  
+
   //objects
   soundsPage2.add(new soundShape(215, 75));
-  
+
   //animals
   soundsPage2.add(new soundShape(395, 65));
   soundsPage2.add(new soundShape(420, 85));
-  
-  
+
+
   //day 8
   //nature - no recorded activities
-  
-  //human activity 
+
+  //human activity
   soundsPage2.add(new soundShape(107, 185));
   soundsPage2.add(new soundShape(132, 185));
   soundsPage2.add(new soundShape(157, 185));
   soundsPage2.add(new soundShape(182, 165));
   soundsPage2.add(new soundShape(207, 193));
-  
+
   //objects
   soundsPage2.add(new soundShape(235, 165));
   soundsPage2.add(new soundShape(260, 157));
   soundsPage2.add(new soundShape(285, 157));
-  
-  //household - no recorded data 
-  
+
+  //household - no recorded data
+
   //transport
   soundsPage2.add(new soundShape(365, 193));
   soundsPage2.add(new soundShape(390, 175));
-  
+
   //technology
   soundsPage2.add(new soundShape(420, 157));
   soundsPage2.add(new soundShape(445, 175));
-  
+
   //day 8
   //nature - no recorded data
-  
+
   //human activity - no recorded data
-  
+
   //objects - no recorded data
-  
+
   //household
   soundsPage2.add(new soundShape(207, 265));
   soundsPage2.add(new soundShape(232, 265));
   soundsPage2.add(new soundShape(257, 257));
-  
+
   //transport - no recorded data
-  
+
   //tecnhology
   soundsPage2.add(new soundShape(335, 275));
-  
+
   //animal
   soundsPage2.add(new soundShape(365, 265));
-  
+
   //day 9
-  //nature - no recorded activities 
-  
+  //nature - no recorded activities
+
   //human activity
   soundsPage2.add(new soundShape(107, 385));
   soundsPage2.add(new soundShape(132, 393));
   soundsPage2.add(new soundShape(157, 375));
   soundsPage2.add(new soundShape(182, 375));
   soundsPage2.add(new soundShape(207, 357));
-  
-  
+
+
   //objects
   soundsPage2.add(new soundShape(240, 375));
-  
+
   //household - no recorded activities
-  
+
   //transport
   soundsPage2.add(new soundShape(305, 365));
-  
-  //technology 
+
+  //technology
   soundsPage2.add(new soundShape(335, 375));
-  
+
   //animals - no recorded data
-  
+
   //day 10
   //nature - no recorded data
-  
+
   //human activity - no recorded data
-  
+
   //objects - no recorded data
-  
+
   //household
   soundsPage2.add(new soundShape(207, 475));
   soundsPage2.add(new soundShape(232, 465));
-  
-  //transport 
+
+  //transport
   soundsPage2.add(new soundShape(260, 493));
   soundsPage2.add(new soundShape(285, 485));
-  
-  
+
+
   //technology
   soundsPage2.add(new soundShape(310, 457));
   soundsPage2.add(new soundShape(335, 475));
-  
-  //animals 
+
+  //animals
   soundsPage2.add(new soundShape(365, 485));
-  
+
   //day 11 (page 3)
   //nature
   soundsPage3.add(new soundShape(57, 65));
-  
+
   //human activity - no data recorded
-  
+
   //objects
   soundsPage3.add(new soundShape(135, 75));
-  
+
   //household - no data recorded
-  
+
   //transport
   soundsPage3.add(new soundShape(215, 75));
-  
+
   //technology
   soundsPage3.add(new soundShape(245, 85));
-  
+
   //animals
   soundsPage3.add(new soundShape(275, 85));
   soundsPage3.add(new soundShape(300, 85));
-  
-  //day 12 
-  
- //nature - no data recorded
- 
- //human activity
- soundsPage3.add(new soundShape(107, 175));
- 
- //objects - no data recorded
- 
- //household - no data recorded
- 
- //transport
- soundsPage3.add(new soundShape(245, 193));
- soundsPage3.add(new soundShape(270, 175));
- soundsPage3.add(new soundShape(295, 185));
- 
- //technology - no data recorded
- 
- 
- //animals - no data recorded
-  
+
+  //day 12
+
+  //nature - no data recorded
+
+  //human activity
+  soundsPage3.add(new soundShape(107, 175));
+
+  //objects - no data recorded
+
+  //household - no data recorded
+
+  //transport
+  soundsPage3.add(new soundShape(245, 193));
+  soundsPage3.add(new soundShape(270, 175));
+  soundsPage3.add(new soundShape(295, 185));
+
+  //technology - no data recorded
+
+
+  //animals - no data recorded
 }
 
 //declaring my objects for categoryLine
@@ -569,7 +568,14 @@ void page1()
   transport5.display();
   technology5.display();
   animals5.display();
-  
+
+  //adding dates to each day
+  dayLabel(1, "19 Oct", 67);
+  dayLabel(2, "20 Oct", 167);
+  dayLabel(3, "21 Oct", 267);
+  dayLabel(4, "22 Oct", 367);
+  dayLabel(5, "23 Oct", 467);
+
 
   //draws the circle for the sounds
   //loops retrieves the sound at given index and loops until each is accessed
@@ -589,7 +595,7 @@ void page2()
   transport6.display();
   technology6.display();
   animals6.display();
-  
+
   //day 7
   nature7.display();
   humanActivity7.display();
@@ -598,7 +604,7 @@ void page2()
   transport7.display();
   technology7.display();
   animals7.display();
-  
+
   //day 8
   nature8.display();
   humanActivity8.display();
@@ -607,7 +613,7 @@ void page2()
   transport8.display();
   technology8.display();
   animals8.display();
-  
+
   //day 9
   nature9.display();
   humanActivity9.display();
@@ -616,8 +622,8 @@ void page2()
   transport9.display();
   technology9.display();
   animals9.display();
-  
-  
+
+
   //day 10
   nature10.display();
   humanActivity10.display();
@@ -626,8 +632,15 @@ void page2()
   transport10.display();
   technology10.display();
   animals10.display();
-  
-  
+
+  //adding dates to each day
+  dayLabel(6, "2 Nov", 67);
+  dayLabel(7, "3 Nov", 167);
+  dayLabel(8, "4 Nov", 267);
+  dayLabel(8, "5 Nov", 367);
+  dayLabel(10, "6 Nov", 467);
+
+
   for (int i = 0; i < soundsPage2.size(); i++) {
     soundsPage2.get(i).display();
   }
@@ -643,7 +656,7 @@ void page3()
   transport11.display();
   technology11.display();
   animals11.display();
-  
+
   //day 12
   nature12.display();
   humanActivity12.display();
@@ -652,9 +665,12 @@ void page3()
   transport12.display();
   technology12.display();
   animals12.display();
-  
-  
-  
+
+  //adding dates to each day
+  dayLabel(11, "9 Nov", 67);
+  dayLabel(12, "10 Nov", 167);
+
+
   for (int i = 0; i < soundsPage3.size(); i++)
   {
     soundsPage3.get(i).display();
@@ -703,4 +719,18 @@ void mousePressed()
       currentPage++;
     }
   }
+}
+
+//adding labels to each data group (each row)
+void dayLabel(int day, String date, float y)
+{
+  fill(0);
+  textAlign(CENTER, CENTER);
+
+  textSize(12);
+  text("Day " + day, 545, y);
+
+  fill(100);
+  textSize(10);
+  text(date, 545, y + 15);
 }
