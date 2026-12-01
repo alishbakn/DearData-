@@ -1,13 +1,10 @@
 //creating a page option for more data entries
 int currentPage = 1;
-int totalPages = 4;
-
-
+int totalPages = 3;
 
 void setup()
 {
   size(600, 600);
-  background(225);
 
   // Initialising objects of categoryLine - Day 1
 
@@ -59,6 +56,70 @@ void setup()
   transport5 = new categoryLine(195, 230, 457, #F78132, true);
   technology5 = new categoryLine(230, 290, 457, #394BBC, true);
   animals5 = new categoryLine(290, 490, 457, #62BEFA, true);
+
+  //day 6 (page 2)
+  nature6 = new categoryLine(42, 120, 57, #97BF7D, true);
+  humanActivity6 = new categoryLine(120, 200, 57, #F04682, true);
+  objects6 = new categoryLine(200, 230, 57, #F2C83B, true);
+  household6 = new categoryLine(230, 280, 57, #C24EE3, false);
+  transport6 = new categoryLine(280, 330, 57, #F78132, false);
+  technology6 = new categoryLine(330, 380, 57, #394BBC, false);
+  animals6 = new categoryLine(380, 490, 57, #62BEFA, true);
+  
+  //day 7 (page 2)
+  nature7 = new categoryLine(42, 92, 157, #97BF7D, false);
+  humanActivity7 = new categoryLine(92, 220, 157, #F04682, true);
+  objects7 = new categoryLine(220, 300, 157, #F2C83B, true);
+  household7 = new categoryLine(300, 350, 157, #C24EE3, false);
+  transport7 = new categoryLine(350, 405, 157, #F78132, true);
+  technology7 = new categoryLine(405, 460, 157, #394BBC, true);
+  animals7 = new categoryLine(460, 490, 157, #62BEFA, false);
+  
+  //day 8 (page 2)
+  nature8 = new categoryLine(42, 92, 257, #97BF7D, false);
+  humanActivity8 = new categoryLine(92, 142, 257, #F04682, false);
+  objects8 = new categoryLine(142, 192, 257, #F2C83B, false);
+  household8 = new categoryLine(192, 270, 257, #C24EE3, true);
+  transport8 = new categoryLine(270, 320, 257, #F78132, false);
+  technology8 = new categoryLine(320, 350, 257, #394BBC, true);
+  animals8 = new categoryLine(350, 490, 257, #62BEFA, false);
+  
+  //day 9 (page 2)
+  nature9 = new categoryLine(42, 92, 357, #97BF7D, false);
+  humanActivity9 = new categoryLine(92, 225, 357, #F04682, true);
+  objects9 = new categoryLine(225, 255, 357, #F2C83B, true);
+  household9 = new categoryLine(255, 290, 357, #C24EE3, false);
+  transport9 = new categoryLine(290, 320, 357, #F78132, true);
+  technology9 = new categoryLine(320, 350, 357, #394BBC, true);
+  animals9 = new categoryLine(350, 490, 357, #62BEFA, false);
+  
+  //day 10 (page 2)
+  nature10 = new categoryLine(42, 92, 457, #97BF7D, false);
+  humanActivity10 = new categoryLine(92, 142, 457, #F04682, false);
+  objects10 = new categoryLine(142, 192, 457, #F2C83B, false);
+  household10 = new categoryLine(192, 245, 457, #C24EE3, true);
+  transport10 = new categoryLine(245, 295, 457, #F78132, true);
+  technology10 = new categoryLine(295, 350, 457, #394BBC, true);
+  animals10 = new categoryLine(350, 490, 457, #62BEFA, true);
+  
+  
+  //day 11 (page 3)
+  nature11 = new categoryLine(42, 70, 57, #97BF7D, true);
+  humanActivity11 = new categoryLine(70, 120, 57, #F04682, false);
+  objects11 = new categoryLine(120, 150, 57, #F2C83B, true);
+  household11 = new categoryLine(150, 200, 57, #C24EE3, false);
+  transport11 = new categoryLine(200, 230, 57, #F78132, true);
+  technology11 = new categoryLine(230, 260, 57, #394BBC, true);
+  animals11 = new categoryLine(260, 490, 57, #62BEFA, true);
+
+  //day 12 (page 3)
+  nature12 = new categoryLine(42, 92, 157, #97BF7D, false);
+  humanActivity12 = new categoryLine(92, 122, 157, #F04682, true);
+  objects12 = new categoryLine(122, 172, 157, #F2C83B, false);
+  household12 = new categoryLine(172, 222, 157, #C24EE3, false);
+  transport12 = new categoryLine(222, 310, 157, #F78132, true);
+  technology12 = new categoryLine(310, 360, 157, #394BBC, false);
+  animals12 = new categoryLine(360, 490, 157, #62BEFA,false);
 
 
   //initialising objects of soundShape
@@ -181,6 +242,160 @@ void setup()
 
   //animals
   soundsPage1.add(new soundShape(305, 475));
+  
+  
+  //page 2 - nature 
+  soundsPage2.add(new soundShape(55, 75));
+  soundsPage2.add(new soundShape(80, 75));
+  soundsPage2.add(new soundShape(105, 75));
+  
+  //human activity
+  soundsPage2.add(new soundShape(135, 57));
+  soundsPage2.add(new soundShape(160, 93));
+  soundsPage2.add(new soundShape(185, 85));
+  
+  //objects
+  soundsPage2.add(new soundShape(215, 75));
+  
+  //animals
+  soundsPage2.add(new soundShape(395, 65));
+  soundsPage2.add(new soundShape(420, 85));
+  
+  
+  //day 8
+  //nature - no recorded activities
+  
+  //human activity 
+  soundsPage2.add(new soundShape(107, 185));
+  soundsPage2.add(new soundShape(132, 185));
+  soundsPage2.add(new soundShape(157, 185));
+  soundsPage2.add(new soundShape(182, 165));
+  soundsPage2.add(new soundShape(207, 193));
+  
+  //objects
+  soundsPage2.add(new soundShape(235, 165));
+  soundsPage2.add(new soundShape(260, 157));
+  soundsPage2.add(new soundShape(285, 157));
+  
+  //household - no recorded data 
+  
+  //transport
+  soundsPage2.add(new soundShape(365, 193));
+  soundsPage2.add(new soundShape(390, 175));
+  
+  //technology
+  soundsPage2.add(new soundShape(420, 157));
+  soundsPage2.add(new soundShape(445, 175));
+  
+  //day 8
+  //nature - no recorded data
+  
+  //human activity - no recorded data
+  
+  //objects - no recorded data
+  
+  //household
+  soundsPage2.add(new soundShape(207, 265));
+  soundsPage2.add(new soundShape(232, 265));
+  soundsPage2.add(new soundShape(257, 257));
+  
+  //transport - no recorded data
+  
+  //tecnhology
+  soundsPage2.add(new soundShape(335, 275));
+  
+  //animal
+  soundsPage2.add(new soundShape(365, 265));
+  
+  //day 9
+  //nature - no recorded activities 
+  
+  //human activity
+  soundsPage2.add(new soundShape(107, 385));
+  soundsPage2.add(new soundShape(132, 393));
+  soundsPage2.add(new soundShape(157, 375));
+  soundsPage2.add(new soundShape(182, 375));
+  soundsPage2.add(new soundShape(207, 357));
+  
+  
+  //objects
+  soundsPage2.add(new soundShape(240, 375));
+  
+  //household - no recorded activities
+  
+  //transport
+  soundsPage2.add(new soundShape(305, 365));
+  
+  //technology 
+  soundsPage2.add(new soundShape(335, 375));
+  
+  //animals - no recorded data
+  
+  //day 10
+  //nature - no recorded data
+  
+  //human activity - no recorded data
+  
+  //objects - no recorded data
+  
+  //household
+  soundsPage2.add(new soundShape(207, 475));
+  soundsPage2.add(new soundShape(232, 465));
+  
+  //transport 
+  soundsPage2.add(new soundShape(260, 493));
+  soundsPage2.add(new soundShape(285, 485));
+  
+  
+  //technology
+  soundsPage2.add(new soundShape(310, 457));
+  soundsPage2.add(new soundShape(335, 475));
+  
+  //animals 
+  soundsPage2.add(new soundShape(365, 485));
+  
+  //day 11 (page 3)
+  //nature
+  soundsPage3.add(new soundShape(57, 65));
+  
+  //human activity - no data recorded
+  
+  //objects
+  soundsPage3.add(new soundShape(135, 75));
+  
+  //household - no data recorded
+  
+  //transport
+  soundsPage3.add(new soundShape(215, 75));
+  
+  //technology
+  soundsPage3.add(new soundShape(245, 85));
+  
+  //animals
+  soundsPage3.add(new soundShape(275, 85));
+  soundsPage3.add(new soundShape(300, 85));
+  
+  //day 12 
+  
+ //nature - no data recorded
+ 
+ //human activity
+ soundsPage3.add(new soundShape(107, 175));
+ 
+ //objects - no data recorded
+ 
+ //household - no data recorded
+ 
+ //transport
+ soundsPage3.add(new soundShape(245, 193));
+ soundsPage3.add(new soundShape(270, 175));
+ soundsPage3.add(new soundShape(295, 185));
+ 
+ //technology - no data recorded
+ 
+ 
+ //animals - no data recorded
+  
 }
 
 //declaring my objects for categoryLine
@@ -224,20 +439,85 @@ categoryLine transport5;
 categoryLine technology5;
 categoryLine animals5;
 
+categoryLine nature6;
+categoryLine humanActivity6;
+categoryLine objects6;
+categoryLine household6;
+categoryLine transport6;
+categoryLine technology6;
+categoryLine animals6;
+
+categoryLine nature7;
+categoryLine humanActivity7;
+categoryLine objects7;
+categoryLine household7;
+categoryLine transport7;
+categoryLine technology7;
+categoryLine animals7;
+
+categoryLine nature8;
+categoryLine humanActivity8;
+categoryLine objects8;
+categoryLine household8;
+categoryLine transport8;
+categoryLine technology8;
+categoryLine animals8;
+
+categoryLine nature9;
+categoryLine humanActivity9;
+categoryLine objects9;
+categoryLine household9;
+categoryLine transport9;
+categoryLine technology9;
+categoryLine animals9;
+
+categoryLine nature10;
+categoryLine humanActivity10;
+categoryLine objects10;
+categoryLine household10;
+categoryLine transport10;
+categoryLine technology10;
+categoryLine animals10;
+
+categoryLine nature11;
+categoryLine humanActivity11;
+categoryLine objects11;
+categoryLine household11;
+categoryLine transport11;
+categoryLine technology11;
+categoryLine animals11;
+
+categoryLine nature12;
+categoryLine humanActivity12;
+categoryLine objects12;
+categoryLine household12;
+categoryLine transport12;
+categoryLine technology12;
+categoryLine animals12;
+
 
 //using arrayList to store all my soundShape objects
 //an empty arrayList
+
+//page 1, days 1-5
 ArrayList<soundShape> soundsPage1 = new ArrayList<soundShape>();
 
+//page 2 - days 6-10
+ArrayList<soundShape> soundsPage2 = new ArrayList<soundShape>();
+
+//page 3
+ArrayList<soundShape> soundsPage3 = new ArrayList<soundShape>();
 
 void draw ()
 {
-
+  background(255);
 
   if (currentPage == 1) {
     page1();
   } else if (currentPage == 2) {
     page2();
+  } else if (currentPage == 3) {
+    page3();
   }
   displayButtons();
 }
@@ -289,6 +569,7 @@ void page1()
   transport5.display();
   technology5.display();
   animals5.display();
+  
 
   //draws the circle for the sounds
   //loops retrieves the sound at given index and loops until each is accessed
@@ -298,14 +579,87 @@ void page1()
   }
 }
 
-void page2() {
-
-  //Day 6-10 categoryLine display calls will go here
-    //for (int i = 0; i < soundsPage2.size(); i++) {
-    //soundsPage2.get(i).display();
-  //}
+void page2()
+{
+  //day 6
+  nature6.display();
+  humanActivity6.display();
+  objects6.display();
+  household6.display();
+  transport6.display();
+  technology6.display();
+  animals6.display();
+  
+  //day 7
+  nature7.display();
+  humanActivity7.display();
+  objects7.display();
+  household7.display();
+  transport7.display();
+  technology7.display();
+  animals7.display();
+  
+  //day 8
+  nature8.display();
+  humanActivity8.display();
+  objects8.display();
+  household8.display();
+  transport8.display();
+  technology8.display();
+  animals8.display();
+  
+  //day 9
+  nature9.display();
+  humanActivity9.display();
+  objects9.display();
+  household9.display();
+  transport9.display();
+  technology9.display();
+  animals9.display();
+  
+  
+  //day 10
+  nature10.display();
+  humanActivity10.display();
+  objects10.display();
+  household10.display();
+  transport10.display();
+  technology10.display();
+  animals10.display();
+  
+  
+  for (int i = 0; i < soundsPage2.size(); i++) {
+    soundsPage2.get(i).display();
+  }
 }
 
+void page3()
+{
+  //day 11
+  nature11.display();
+  humanActivity11.display();
+  objects11.display();
+  household11.display();
+  transport11.display();
+  technology11.display();
+  animals11.display();
+  
+  //day 12
+  nature12.display();
+  humanActivity12.display();
+  objects12.display();
+  household12.display();
+  transport12.display();
+  technology12.display();
+  animals12.display();
+  
+  
+  
+  for (int i = 0; i < soundsPage3.size(); i++)
+  {
+    soundsPage3.get(i).display();
+  }
+}
 
 void displayButtons()
 {
@@ -313,10 +667,10 @@ void displayButtons()
   fill(255);
   stroke(0);
   strokeWeight(1);
-  rect(40, 540, 100, 30);
+  rect(40, 540, 100, 30, 5);
 
   // Next button
-  rect(460, 540, 100, 30);
+  rect(460, 540, 100, 30, 5);
 
   // Button text
   fill(0);
